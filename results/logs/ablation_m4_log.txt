@@ -1,0 +1,44 @@
+﻿== seed 0: training oversampled model ==
+   269s; blocked transitions 19.1%, rare-event transitions 7.1% of the data
+   seed 0 H=1 V0 baseline              done (455s)
+   seed 0 H=1 V1 +bump memory          done (491s)
+   seed 0 H=1 V2 +wall-aware dist      done (532s)
+   seed 0 H=1 V12 +bump +wall-aware    done (570s)
+   seed 0 H=1 V3 +oversampling         done (607s)
+   seed 0 H=1 V4 all three             done (645s)
+   seed 0 H=3 V0 baseline              done (826s)
+   seed 0 H=3 V1 +bump memory          done (952s)
+   seed 0 H=3 V2 +wall-aware dist      done (1111s)
+   seed 0 H=3 V12 +bump +wall-aware    done (1258s)
+   seed 0 H=3 V3 +oversampling         done (1421s)
+   seed 0 H=3 V4 all three             done (1514s)
+== seed 1: training oversampled model ==
+   1753s; blocked transitions 18.3%, rare-event transitions 7.0% of the data
+   seed 1 H=1 V0 baseline              done (1837s)
+   seed 1 H=1 V1 +bump memory          done (1857s)
+   seed 1 H=1 V2 +wall-aware dist      done (1879s)
+   seed 1 H=1 V12 +bump +wall-aware    done (1901s)
+   seed 1 H=1 V3 +oversampling         done (1925s)
+   seed 1 H=1 V4 all three             done (1949s)
+   seed 1 H=3 V0 baseline              done (2078s)
+   seed 1 H=3 V1 +bump memory          done (2170s)
+   seed 1 H=3 V2 +wall-aware dist      done (2260s)
+   seed 1 H=3 V12 +bump +wall-aware    done (2329s)
+   seed 1 H=3 V3 +oversampling         done (2398s)
+   seed 1 H=3 V4 all three             done (2465s)
+== seed 2: training oversampled model ==
+   2665s; blocked transitions 18.9%, rare-event transitions 6.7% of the data
+   seed 2 H=1 V0 baseline              done (2738s)
+   seed 2 H=1 V1 +bump memory          done (2757s)
+   seed 2 H=1 V2 +wall-aware dist      done (2778s)
+   seed 2 H=1 V12 +bump +wall-aware    done (2800s)
+   seed 2 H=1 V3 +oversampling         done (2818s)
+   seed 2 H=1 V4 all three             done (2839s)
+   seed 2 H=3 V0 baseline              done (2925s)
+   seed 2 H=3 V1 +bump memory          done (2988s)
+   seed 2 H=3 V2 +wall-aware dist      done (3058s)
+   seed 2 H=3 V12 +bump +wall-aware    done (3123s)
+   seed 2 H=3 V3 +oversampling         done (3186s)
+   seed 2 H=3 V4 all three             done (3250s)
+Done in 55.3 min
+summary written to results\ablation_m4

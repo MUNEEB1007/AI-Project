@@ -1,0 +1,290 @@
+﻿== Training Q-learning ==
+  seed 0: 48s, final success 0.35
+  seed 1: 44s, final success 0.36
+  seed 2: 74s, final success 0.32
+== Training world models ==
+  seed 0, loss mode 'fixed'
+  epoch   0  loss 3.0833  val_obs_mse 0.6844
+  epoch   5  loss 1.0806  val_obs_mse 0.4111
+  epoch  10  loss 0.9619  val_obs_mse 0.3824
+  epoch  15  loss 0.8500  val_obs_mse 0.3659
+  epoch  20  loss 0.7923  val_obs_mse 0.3541
+  epoch  25  loss 0.7335  val_obs_mse 0.3464
+  epoch  30  loss 0.6769  val_obs_mse 0.3404
+  epoch  35  loss 0.5803  val_obs_mse 0.3338
+  epoch  40  loss 0.5026  val_obs_mse 0.3300
+  epoch  45  loss 0.4571  val_obs_mse 0.3215
+  epoch  50  loss 0.4707  val_obs_mse 0.3200
+  epoch  55  loss 0.3812  val_obs_mse 0.3034
+  epoch  59  loss 0.4089  val_obs_mse 0.3068
+  seed 0, loss mode 'harmony2'
+  epoch   0  loss 2.5503  val_obs_mse 0.5091
+  epoch   5  loss 1.7137  val_obs_mse 0.3689
+  epoch  10  loss 1.6109  val_obs_mse 0.3362
+  epoch  15  loss 1.5034  val_obs_mse 0.3277
+  epoch  20  loss 1.4348  val_obs_mse 0.3145
+  epoch  25  loss 1.3732  val_obs_mse 0.3080
+  epoch  30  loss 1.3386  val_obs_mse 0.3010
+  epoch  35  loss 1.2641  val_obs_mse 0.3029
+  epoch  40  loss 1.2049  val_obs_mse 0.2924
+  epoch  45  loss 1.1947  val_obs_mse 0.2937
+  epoch  50  loss 1.1177  val_obs_mse 0.2930
+  epoch  55  loss 1.2132  val_obs_mse 0.2899
+  epoch  59  loss 1.0783  val_obs_mse 0.2883
+  learned task weights (1/sigma): [1.571, 8.737]
+  seed 0, loss mode 'harmony3'
+  epoch   0  loss 3.8048  val_obs_mse 0.5042
+  epoch   5  loss 2.6824  val_obs_mse 0.3682
+  epoch  10  loss 2.5389  val_obs_mse 0.3398
+  epoch  15  loss 2.4049  val_obs_mse 0.3217
+  epoch  20  loss 2.3008  val_obs_mse 0.3117
+  epoch  25  loss 2.2208  val_obs_mse 0.3048
+  epoch  30  loss 2.1099  val_obs_mse 0.3037
+  epoch  35  loss 2.0202  val_obs_mse 0.3023
+  epoch  40  loss 1.9909  val_obs_mse 0.3041
+  epoch  45  loss 1.9425  val_obs_mse 0.3044
+  epoch  50  loss 1.9176  val_obs_mse 0.2992
+  epoch  55  loss 1.8066  val_obs_mse 0.3044
+  epoch  59  loss 1.7252  val_obs_mse 0.2976
+  learned task weights (1/sigma): [1.474, 8.006, 2.553]
+  seed 1, loss mode 'fixed'
+  epoch   0  loss 2.9772  val_obs_mse 0.5672
+  epoch   5  loss 1.0678  val_obs_mse 0.4041
+  epoch  10  loss 0.9477  val_obs_mse 0.3823
+  epoch  15  loss 0.8354  val_obs_mse 0.3586
+  epoch  20  loss 0.7511  val_obs_mse 0.3473
+  epoch  25  loss 0.6481  val_obs_mse 0.3355
+  epoch  30  loss 0.5711  val_obs_mse 0.3320
+  epoch  35  loss 0.5130  val_obs_mse 0.3310
+  epoch  40  loss 0.4695  val_obs_mse 0.3252
+  epoch  45  loss 0.4741  val_obs_mse 0.3237
+  epoch  50  loss 0.4145  val_obs_mse 0.3176
+  epoch  55  loss 0.4178  val_obs_mse 0.3157
+  epoch  59  loss 0.3731  val_obs_mse 0.3072
+  seed 1, loss mode 'harmony2'
+  epoch   0  loss 2.5496  val_obs_mse 0.5094
+  epoch   5  loss 1.6978  val_obs_mse 0.3719
+  epoch  10  loss 1.6009  val_obs_mse 0.3402
+  epoch  15  loss 1.5141  val_obs_mse 0.3211
+  epoch  20  loss 1.4567  val_obs_mse 0.3112
+  epoch  25  loss 1.3730  val_obs_mse 0.3019
+  epoch  30  loss 1.3101  val_obs_mse 0.3040
+  epoch  35  loss 1.2535  val_obs_mse 0.2972
+  epoch  40  loss 1.2228  val_obs_mse 0.3172
+  epoch  45  loss 1.1639  val_obs_mse 0.2977
+  epoch  50  loss 1.1420  val_obs_mse 0.3063
+  epoch  55  loss 1.1698  val_obs_mse 0.2919
+  epoch  59  loss 1.0556  val_obs_mse 0.2944
+  learned task weights (1/sigma): [1.607, 9.211]
+  seed 1, loss mode 'harmony3'
+  epoch   0  loss 3.7360  val_obs_mse 0.5051
+  epoch   5  loss 2.6539  val_obs_mse 0.3693
+  epoch  10  loss 2.4778  val_obs_mse 0.3383
+  epoch  15  loss 2.3421  val_obs_mse 0.3215
+  epoch  20  loss 2.2600  val_obs_mse 0.3098
+  epoch  25  loss 2.1414  val_obs_mse 0.2992
+  epoch  30  loss 2.0438  val_obs_mse 0.2990
+  epoch  35  loss 2.0194  val_obs_mse 0.3017
+  epoch  40  loss 1.9063  val_obs_mse 0.3045
+  epoch  45  loss 1.8503  val_obs_mse 0.3018
+  epoch  50  loss 1.8355  val_obs_mse 0.2956
+  epoch  55  loss 1.7356  val_obs_mse 0.2992
+  epoch  59  loss 1.6965  val_obs_mse 0.2992
+  learned task weights (1/sigma): [1.423, 7.165, 3.145]
+  seed 2, loss mode 'fixed'
+  epoch   0  loss 3.0890  val_obs_mse 0.7243
+  epoch   5  loss 1.0103  val_obs_mse 0.4080
+  epoch  10  loss 0.8763  val_obs_mse 0.3840
+  epoch  15  loss 0.7990  val_obs_mse 0.3686
+  epoch  20  loss 0.7329  val_obs_mse 0.3558
+  epoch  25  loss 0.7064  val_obs_mse 0.3433
+  epoch  30  loss 0.6028  val_obs_mse 0.3375
+  epoch  35  loss 0.5642  val_obs_mse 0.3312
+  epoch  40  loss 0.5118  val_obs_mse 0.3294
+  epoch  45  loss 0.4795  val_obs_mse 0.3196
+  epoch  50  loss 0.4060  val_obs_mse 0.3127
+  epoch  55  loss 0.4139  val_obs_mse 0.3114
+  epoch  59  loss 0.3685  val_obs_mse 0.3094
+  seed 2, loss mode 'harmony2'
+  epoch   0  loss 2.5187  val_obs_mse 0.4960
+  epoch   5  loss 1.6651  val_obs_mse 0.3646
+  epoch  10  loss 1.5546  val_obs_mse 0.3344
+  epoch  15  loss 1.4756  val_obs_mse 0.3219
+  epoch  20  loss 1.4054  val_obs_mse 0.3164
+  epoch  25  loss 1.3773  val_obs_mse 0.3209
+  epoch  30  loss 1.2957  val_obs_mse 0.3023
+  epoch  35  loss 1.2538  val_obs_mse 0.3065
+  epoch  40  loss 1.2157  val_obs_mse 0.3026
+  epoch  45  loss 1.1449  val_obs_mse 0.2976
+  epoch  50  loss 1.1820  val_obs_mse 0.2917
+  epoch  55  loss 1.2054  val_obs_mse 0.3006
+  epoch  59  loss 1.0878  val_obs_mse 0.2997
+  learned task weights (1/sigma): [1.607, 8.434]
+  seed 2, loss mode 'harmony3'
+  epoch   0  loss 3.6933  val_obs_mse 0.4894
+  epoch   5  loss 2.6031  val_obs_mse 0.3586
+  epoch  10  loss 2.4577  val_obs_mse 0.3303
+  epoch  15  loss 2.3429  val_obs_mse 0.3182
+  epoch  20  loss 2.2501  val_obs_mse 0.3105
+  epoch  25  loss 2.1736  val_obs_mse 0.3088
+  epoch  30  loss 2.0547  val_obs_mse 0.2986
+  epoch  35  loss 1.9936  val_obs_mse 0.2923
+  epoch  40  loss 1.9217  val_obs_mse 0.3033
+  epoch  45  loss 1.8597  val_obs_mse 0.2989
+  epoch  50  loss 1.7878  val_obs_mse 0.2932
+  epoch  55  loss 1.8219  val_obs_mse 0.3010
+  epoch  59  loss 1.7712  val_obs_mse 0.3000
+  learned task weights (1/sigma): [1.502, 6.677, 2.762]
+== Evaluating methods ==
+  train_layouts   A*                   seed 0: success 0.57 rival-wins 0.37 reward   2.49 steps  19.1 1.7 ms/step
+  train_layouts   TrueModel-3step      seed 0: success 0.60 rival-wins 0.20 reward   3.87 steps  18.7 16.9 ms/step
+  train_layouts   Q-learning           seed 0: success 0.40 rival-wins 0.60 reward  -1.86 steps  22.6 0.1 ms/step
+  train_layouts   WM-1step-reward      seed 0: success 0.00 rival-wins 0.97 reward -11.94 steps  27.7 4.3 ms/step
+  train_layouts   WM-1step-goal        seed 0: success 0.27 rival-wins 0.63 reward  -4.22 steps  25.6 5.2 ms/step
+  train_layouts   WM-3step-reward      seed 0: success 0.00 rival-wins 0.93 reward -11.85 steps  26.5 16.7 ms/step
+  train_layouts   WM-3step-goal        seed 0: success 0.10 rival-wins 0.77 reward  -7.95 steps  24.1 17.6 ms/step
+  train_layouts   WM-5step-goal        seed 0: success 0.03 rival-wins 0.90 reward -10.40 steps  26.0 141.1 ms/step
+  train_layouts   WM-1step-goal-H2     seed 0: success 0.23 rival-wins 0.63 reward  -4.94 steps  23.4 5.1 ms/step
+  train_layouts   WM-3step-goal-H2     seed 0: success 0.13 rival-wins 0.77 reward  -7.18 steps  25.8 17.9 ms/step
+  train_layouts   WM-1step-goal-H3     seed 0: success 0.13 rival-wins 0.70 reward  -6.62 steps  21.8 5.2 ms/step
+  train_layouts   WM-3step-goal-H3     seed 0: success 0.00 rival-wins 0.90 reward -10.88 steps  25.8 17.6 ms/step
+  train_layouts   Q-learning           seed 1: success 0.37 rival-wins 0.57 reward  -2.03 steps  21.6 0.1 ms/step
+  train_layouts   WM-1step-reward      seed 1: success 0.00 rival-wins 0.87 reward -11.59 steps  24.5 4.3 ms/step
+  train_layouts   WM-1step-goal        seed 1: success 0.33 rival-wins 0.43 reward  -2.13 steps  22.3 5.1 ms/step
+  train_layouts   WM-3step-reward      seed 1: success 0.00 rival-wins 0.93 reward -11.65 steps  26.5 17.6 ms/step
+  train_layouts   WM-3step-goal        seed 1: success 0.10 rival-wins 0.77 reward  -8.25 steps  27.5 17.8 ms/step
+  train_layouts   WM-1step-goal-H2     seed 1: success 0.17 rival-wins 0.73 reward  -6.64 steps  26.4 5.1 ms/step
+  train_layouts   WM-3step-goal-H2     seed 1: success 0.00 rival-wins 0.87 reward -10.43 steps  29.3 17.6 ms/step
+  train_layouts   WM-1step-goal-H3     seed 1: success 0.07 rival-wins 0.90 reward  -9.61 steps  30.1 5.2 ms/step
+  train_layouts   WM-3step-goal-H3     seed 1: success 0.13 rival-wins 0.83 reward  -8.69 steps  29.3 17.5 ms/step
+  train_layouts   Q-learning           seed 2: success 0.37 rival-wins 0.63 reward  -2.84 steps  23.7 0.1 ms/step
+  train_layouts   WM-1step-reward      seed 2: success 0.00 rival-wins 0.93 reward -11.74 steps  26.1 4.3 ms/step
+  train_layouts   WM-1step-goal        seed 2: success 0.27 rival-wins 0.67 reward  -4.42 steps  22.2 5.2 ms/step
+  train_layouts   WM-3step-reward      seed 2: success 0.00 rival-wins 0.97 reward -11.72 steps  26.2 16.8 ms/step
+  train_layouts   WM-3step-goal        seed 2: success 0.10 rival-wins 0.70 reward  -7.98 steps  23.8 17.8 ms/step
+  train_layouts   WM-1step-goal-H2     seed 2: success 0.17 rival-wins 0.70 reward  -6.59 steps  25.9 5.2 ms/step
+  train_layouts   WM-3step-goal-H2     seed 2: success 0.00 rival-wins 0.70 reward  -9.28 steps  23.8 17.6 ms/step
+  train_layouts   WM-1step-goal-H3     seed 2: success 0.27 rival-wins 0.63 reward  -4.60 steps  25.3 5.1 ms/step
+  train_layouts   WM-3step-goal-H3     seed 2: success 0.00 rival-wins 0.93 reward -10.74 steps  25.4 17.9 ms/step
+  unseen_layouts  A*                   seed 0: success 0.43 rival-wins 0.30 reward  -0.42 steps  30.5 2.1 ms/step
+  unseen_layouts  TrueModel-3step      seed 0: success 0.33 rival-wins 0.30 reward  -1.20 steps  23.0 16.1 ms/step
+  unseen_layouts  Q-learning           seed 0: success 0.00 rival-wins 0.90 reward -11.82 steps  24.5 0.1 ms/step
+  unseen_layouts  WM-1step-reward      seed 0: success 0.00 rival-wins 0.93 reward -11.78 steps  25.2 4.3 ms/step
+  unseen_layouts  WM-1step-goal        seed 0: success 0.03 rival-wins 0.43 reward  -8.37 steps  31.7 5.1 ms/step
+  unseen_layouts  WM-3step-reward      seed 0: success 0.00 rival-wins 0.93 reward -11.93 steps  26.0 16.8 ms/step
+  unseen_layouts  WM-3step-goal        seed 0: success 0.00 rival-wins 0.60 reward  -9.50 steps  27.7 17.5 ms/step
+  unseen_layouts  WM-5step-goal        seed 0: success 0.00 rival-wins 0.73 reward -10.65 steps  26.5 140.5 ms/step
+  unseen_layouts  WM-1step-goal-H2     seed 0: success 0.00 rival-wins 0.60 reward  -9.78 steps  27.8 5.4 ms/step
+  unseen_layouts  WM-3step-goal-H2     seed 0: success 0.00 rival-wins 0.63 reward  -9.44 steps  25.4 17.8 ms/step
+  unseen_layouts  WM-1step-goal-H3     seed 0: success 0.00 rival-wins 0.57 reward  -9.46 steps  28.3 5.1 ms/step
+  unseen_layouts  WM-3step-goal-H3     seed 0: success 0.00 rival-wins 0.53 reward  -9.13 steps  23.3 17.7 ms/step
+  unseen_layouts  Q-learning           seed 1: success 0.00 rival-wins 0.73 reward -10.89 steps  22.9 0.1 ms/step
+  unseen_layouts  WM-1step-reward      seed 1: success 0.00 rival-wins 0.93 reward -11.99 steps  24.6 4.3 ms/step
+  unseen_layouts  WM-1step-goal        seed 1: success 0.03 rival-wins 0.60 reward  -8.80 steps  31.6 5.1 ms/step
+  unseen_layouts  WM-3step-reward      seed 1: success 0.00 rival-wins 0.80 reward -11.02 steps  24.8 16.7 ms/step
+  unseen_layouts  WM-3step-goal        seed 1: success 0.03 rival-wins 0.67 reward  -9.76 steps  30.9 17.7 ms/step
+  unseen_layouts  WM-1step-goal-H2     seed 1: success 0.03 rival-wins 0.43 reward  -8.03 steps  28.3 5.2 ms/step
+  unseen_layouts  WM-3step-goal-H2     seed 1: success 0.00 rival-wins 0.60 reward  -9.69 steps  29.3 17.9 ms/step
+  unseen_layouts  WM-1step-goal-H3     seed 1: success 0.00 rival-wins 0.70 reward -10.89 steps  38.9 5.1 ms/step
+  unseen_layouts  WM-3step-goal-H3     seed 1: success 0.00 rival-wins 0.73 reward -11.13 steps  35.3 17.8 ms/step
+  unseen_layouts  Q-learning           seed 2: success 0.00 rival-wins 0.87 reward -11.50 steps  23.7 0.1 ms/step
+  unseen_layouts  WM-1step-reward      seed 2: success 0.00 rival-wins 0.97 reward -12.26 steps  26.2 4.3 ms/step
+  unseen_layouts  WM-1step-goal        seed 2: success 0.00 rival-wins 0.77 reward -10.64 steps  33.4 5.2 ms/step
+  unseen_layouts  WM-3step-reward      seed 2: success 0.00 rival-wins 1.00 reward -12.37 steps  25.1 16.7 ms/step
+  unseen_layouts  WM-3step-goal        seed 2: success 0.03 rival-wins 0.73 reward  -9.81 steps  28.1 17.5 ms/step
+  unseen_layouts  WM-1step-goal-H2     seed 2: success 0.07 rival-wins 0.73 reward  -9.00 steps  27.3 5.1 ms/step
+  unseen_layouts  WM-3step-goal-H2     seed 2: success 0.00 rival-wins 0.77 reward -10.28 steps  23.8 17.6 ms/step
+  unseen_layouts  WM-1step-goal-H3     seed 2: success 0.03 rival-wins 0.53 reward  -9.04 steps  35.1 5.1 ms/step
+  unseen_layouts  WM-3step-goal-H3     seed 2: success 0.03 rival-wins 0.53 reward  -8.74 steps  22.4 17.6 ms/step
+  high_slip       A*                   seed 0: success 0.37 rival-wins 0.57 reward  -2.08 steps  21.5 1.1 ms/step
+  high_slip       TrueModel-3step      seed 0: success 0.43 rival-wins 0.43 reward  -0.31 steps  21.1 13.4 ms/step
+  high_slip       Q-learning           seed 0: success 0.20 rival-wins 0.67 reward  -5.41 steps  22.1 0.1 ms/step
+  high_slip       WM-1step-reward      seed 0: success 0.00 rival-wins 0.87 reward -11.33 steps  24.6 4.3 ms/step
+  high_slip       WM-1step-goal        seed 0: success 0.10 rival-wins 0.73 reward  -7.80 steps  25.0 5.2 ms/step
+  high_slip       WM-3step-reward      seed 0: success 0.00 rival-wins 0.93 reward -11.86 steps  25.9 16.8 ms/step
+  high_slip       WM-3step-goal        seed 0: success 0.00 rival-wins 0.87 reward  -9.94 steps  24.7 17.6 ms/step
+  high_slip       WM-1step-goal-H2     seed 0: success 0.20 rival-wins 0.60 reward  -5.30 steps  23.6 5.7 ms/step
+  high_slip       WM-3step-goal-H2     seed 0: success 0.07 rival-wins 0.80 reward  -8.81 steps  23.4 17.6 ms/step
+  high_slip       WM-1step-goal-H3     seed 0: success 0.03 rival-wins 0.87 reward  -9.36 steps  23.3 5.3 ms/step
+  high_slip       WM-3step-goal-H3     seed 0: success 0.00 rival-wins 0.87 reward -10.73 steps  25.3 17.8 ms/step
+  high_slip       Q-learning           seed 1: success 0.17 rival-wins 0.67 reward  -5.94 steps  22.4 0.1 ms/step
+  high_slip       WM-1step-reward      seed 1: success 0.00 rival-wins 0.77 reward -10.74 steps  23.1 4.3 ms/step
+  high_slip       WM-1step-goal        seed 1: success 0.27 rival-wins 0.60 reward  -4.37 steps  25.0 5.1 ms/step
+  high_slip       WM-3step-reward      seed 1: success 0.00 rival-wins 0.90 reward -11.38 steps  24.8 17.3 ms/step
+  high_slip       WM-3step-goal        seed 1: success 0.07 rival-wins 0.80 reward  -8.86 steps  23.9 17.7 ms/step
+  high_slip       WM-1step-goal-H2     seed 1: success 0.17 rival-wins 0.67 reward  -6.16 steps  21.9 5.1 ms/step
+  high_slip       WM-3step-goal-H2     seed 1: success 0.03 rival-wins 0.83 reward  -9.63 steps  23.7 17.7 ms/step
+  high_slip       WM-1step-goal-H3     seed 1: success 0.07 rival-wins 0.83 reward  -9.06 steps  26.3 5.2 ms/step
+  high_slip       WM-3step-goal-H3     seed 1: success 0.00 rival-wins 0.90 reward -11.16 steps  28.0 17.5 ms/step
+  high_slip       Q-learning           seed 2: success 0.13 rival-wins 0.73 reward  -7.18 steps  23.1 0.1 ms/step
+  high_slip       WM-1step-reward      seed 2: success 0.00 rival-wins 0.90 reward -11.49 steps  27.3 4.3 ms/step
+  high_slip       WM-1step-goal        seed 2: success 0.20 rival-wins 0.60 reward  -5.28 steps  21.5 5.1 ms/step
+  high_slip       WM-3step-reward      seed 2: success 0.00 rival-wins 0.90 reward -11.15 steps  26.5 17.1 ms/step
+  high_slip       WM-3step-goal        seed 2: success 0.03 rival-wins 0.73 reward  -9.18 steps  24.1 17.5 ms/step
+  high_slip       WM-1step-goal-H2     seed 2: success 0.10 rival-wins 0.67 reward  -7.49 steps  24.6 5.1 ms/step
+  high_slip       WM-3step-goal-H2     seed 2: success 0.03 rival-wins 0.83 reward  -9.56 steps  24.9 17.6 ms/step
+  high_slip       WM-1step-goal-H3     seed 2: success 0.13 rival-wins 0.63 reward  -6.88 steps  23.8 5.1 ms/step
+  high_slip       WM-3step-goal-H3     seed 2: success 0.00 rival-wins 0.83 reward -10.23 steps  24.6 17.4 ms/step
+  fast_gates      A*                   seed 0: success 0.57 rival-wins 0.37 reward   2.50 steps  19.0 1.0 ms/step
+  fast_gates      TrueModel-3step      seed 0: success 0.60 rival-wins 0.23 reward   3.68 steps  18.8 13.9 ms/step
+  fast_gates      Q-learning           seed 0: success 0.37 rival-wins 0.53 reward  -1.97 steps  21.4 0.1 ms/step
+  fast_gates      WM-1step-reward      seed 0: success 0.00 rival-wins 0.87 reward -11.42 steps  25.5 4.3 ms/step
+  fast_gates      WM-1step-goal        seed 0: success 0.17 rival-wins 0.80 reward  -6.82 steps  23.9 5.2 ms/step
+  fast_gates      WM-3step-reward      seed 0: success 0.00 rival-wins 0.90 reward -11.59 steps  25.6 16.7 ms/step
+  fast_gates      WM-3step-goal        seed 0: success 0.17 rival-wins 0.80 reward  -6.98 steps  24.8 19.1 ms/step
+  fast_gates      WM-1step-goal-H2     seed 0: success 0.13 rival-wins 0.77 reward  -7.06 steps  23.6 5.1 ms/step
+  fast_gates      WM-3step-goal-H2     seed 0: success 0.13 rival-wins 0.80 reward  -7.65 steps  24.5 17.5 ms/step
+  fast_gates      WM-1step-goal-H3     seed 0: success 0.17 rival-wins 0.70 reward  -6.18 steps  23.8 5.7 ms/step
+  fast_gates      WM-3step-goal-H3     seed 0: success 0.00 rival-wins 0.80 reward -10.22 steps  24.2 18.1 ms/step
+  fast_gates      Q-learning           seed 1: success 0.37 rival-wins 0.47 reward  -1.90 steps  22.7 0.1 ms/step
+  fast_gates      WM-1step-reward      seed 1: success 0.00 rival-wins 0.77 reward -10.95 steps  25.2 4.3 ms/step
+  fast_gates      WM-1step-goal        seed 1: success 0.27 rival-wins 0.63 reward  -4.12 steps  22.8 5.2 ms/step
+  fast_gates      WM-3step-reward      seed 1: success 0.00 rival-wins 0.97 reward -11.84 steps  26.1 17.1 ms/step
+  fast_gates      WM-3step-goal        seed 1: success 0.03 rival-wins 0.87 reward -10.03 steps  26.0 17.4 ms/step
+  fast_gates      WM-1step-goal-H2     seed 1: success 0.13 rival-wins 0.70 reward  -7.12 steps  25.6 5.3 ms/step
+  fast_gates      WM-3step-goal-H2     seed 1: success 0.00 rival-wins 0.90 reward -10.65 steps  28.5 17.7 ms/step
+  fast_gates      WM-1step-goal-H3     seed 1: success 0.10 rival-wins 0.80 reward  -8.74 steps  28.7 5.2 ms/step
+  fast_gates      WM-3step-goal-H3     seed 1: success 0.00 rival-wins 0.90 reward -10.96 steps  26.0 17.6 ms/step
+  fast_gates      Q-learning           seed 2: success 0.13 rival-wins 0.83 reward  -7.55 steps  25.9 0.1 ms/step
+  fast_gates      WM-1step-reward      seed 2: success 0.00 rival-wins 0.67 reward -10.33 steps  27.0 4.3 ms/step
+  fast_gates      WM-1step-goal        seed 2: success 0.27 rival-wins 0.70 reward  -4.54 steps  22.4 5.3 ms/step
+  fast_gates      WM-3step-reward      seed 2: success 0.00 rival-wins 0.97 reward -11.87 steps  26.3 16.9 ms/step
+  fast_gates      WM-3step-goal        seed 2: success 0.10 rival-wins 0.77 reward  -7.83 steps  24.3 18.2 ms/step
+  fast_gates      WM-1step-goal-H2     seed 2: success 0.20 rival-wins 0.57 reward  -5.38 steps  24.8 5.3 ms/step
+  fast_gates      WM-3step-goal-H2     seed 2: success 0.00 rival-wins 0.70 reward  -9.31 steps  24.8 18.1 ms/step
+  fast_gates      WM-1step-goal-H3     seed 2: success 0.23 rival-wins 0.63 reward  -5.22 steps  27.2 5.2 ms/step
+  fast_gates      WM-3step-goal-H3     seed 2: success 0.00 rival-wins 0.90 reward -10.91 steps  25.4 17.7 ms/step
+  fast_rival      A*                   seed 0: success 0.37 rival-wins 0.57 reward  -1.94 steps  23.1 1.2 ms/step
+  fast_rival      TrueModel-3step      seed 0: success 0.57 rival-wins 0.33 reward   2.98 steps  15.9 13.2 ms/step
+  fast_rival      Q-learning           seed 0: success 0.33 rival-wins 0.67 reward  -3.07 steps  16.7 0.1 ms/step
+  fast_rival      WM-1step-reward      seed 0: success 0.00 rival-wins 0.93 reward -11.13 steps  20.6 4.3 ms/step
+  fast_rival      WM-1step-goal        seed 0: success 0.17 rival-wins 0.83 reward  -6.41 steps  18.7 5.1 ms/step
+  fast_rival      WM-3step-reward      seed 0: success 0.00 rival-wins 0.97 reward -11.25 steps  18.1 16.7 ms/step
+  fast_rival      WM-3step-goal        seed 0: success 0.00 rival-wins 1.00 reward -10.11 steps  18.4 17.6 ms/step
+  fast_rival      WM-1step-goal-H2     seed 0: success 0.13 rival-wins 0.83 reward  -6.88 steps  17.8 5.2 ms/step
+  fast_rival      WM-3step-goal-H2     seed 0: success 0.17 rival-wins 0.70 reward  -5.97 steps  17.7 21.4 ms/step
+  fast_rival      WM-1step-goal-H3     seed 0: success 0.03 rival-wins 0.77 reward  -7.76 steps  16.3 5.3 ms/step
+  fast_rival      WM-3step-goal-H3     seed 0: success 0.07 rival-wins 0.93 reward  -8.81 steps  18.1 17.8 ms/step
+  fast_rival      Q-learning           seed 1: success 0.30 rival-wins 0.70 reward  -3.70 steps  17.0 0.1 ms/step
+  fast_rival      WM-1step-reward      seed 1: success 0.00 rival-wins 0.97 reward -11.44 steps  18.1 4.3 ms/step
+  fast_rival      WM-1step-goal        seed 1: success 0.20 rival-wins 0.57 reward  -5.41 steps  26.1 5.1 ms/step
+  fast_rival      WM-3step-reward      seed 1: success 0.00 rival-wins 1.00 reward -11.44 steps  18.4 16.7 ms/step
+  fast_rival      WM-3step-goal        seed 1: success 0.00 rival-wins 0.80 reward  -9.28 steps  17.5 17.6 ms/step
+  fast_rival      WM-1step-goal-H2     seed 1: success 0.07 rival-wins 0.83 reward  -8.12 steps  17.5 5.2 ms/step
+  fast_rival      WM-3step-goal-H2     seed 1: success 0.00 rival-wins 0.93 reward  -9.87 steps  18.1 17.6 ms/step
+  fast_rival      WM-1step-goal-H3     seed 1: success 0.13 rival-wins 0.87 reward  -7.64 steps  18.4 5.2 ms/step
+  fast_rival      WM-3step-goal-H3     seed 1: success 0.00 rival-wins 0.97 reward -10.45 steps  18.2 17.6 ms/step
+  fast_rival      Q-learning           seed 2: success 0.30 rival-wins 0.63 reward  -3.52 steps  17.2 0.1 ms/step
+  fast_rival      WM-1step-reward      seed 2: success 0.00 rival-wins 0.90 reward -10.90 steps  18.0 4.3 ms/step
+  fast_rival      WM-1step-goal        seed 2: success 0.27 rival-wins 0.70 reward  -3.92 steps  17.6 5.2 ms/step
+  fast_rival      WM-3step-reward      seed 2: success 0.00 rival-wins 1.00 reward -11.38 steps  18.5 16.8 ms/step
+  fast_rival      WM-3step-goal        seed 2: success 0.07 rival-wins 0.87 reward  -8.52 steps  17.8 17.5 ms/step
+  fast_rival      WM-1step-goal-H2     seed 2: success 0.10 rival-wins 0.87 reward  -7.94 steps  23.1 5.1 ms/step
+  fast_rival      WM-3step-goal-H2     seed 2: success 0.00 rival-wins 0.90 reward  -9.92 steps  25.2 17.6 ms/step
+  fast_rival      WM-1step-goal-H3     seed 2: success 0.03 rival-wins 0.97 reward  -9.36 steps  18.3 5.1 ms/step
+  fast_rival      WM-3step-goal-H3     seed 2: success 0.00 rival-wins 0.83 reward  -9.97 steps  17.3 18.5 ms/step
+== Data-size study ==
+  n=1000: 3-step pos err 1.08, success 0.00
+  n=5000: 3-step pos err 0.96, success 0.13
+  n=20000: 3-step pos err 0.94, success 0.02
+Done in 81.2 min. Results in results\full/

@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated slide previews (rebuilt by docs/slides/build_deck.ps1)
+docs/slides/preview/

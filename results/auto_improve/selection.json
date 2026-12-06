@@ -1,0 +1,44 @@
+{
+ "oh_over4_div/H1/b0f1m1/lu0.0": {
+  "labels": [
+   "best overall"
+  ],
+  "cfg": {
+   "model": "oh_over4_div",
+   "H": 1,
+   "bump": false,
+   "bfs": true,
+   "mask": true,
+   "lu": 0.0
+  },
+  "val_obj": 0.7166666666666667
+ },
+ "oh_over4_div/H1/b0f1m0/lu0.0": {
+  "labels": [
+   "best without rule filter"
+  ],
+  "cfg": {
+   "model": "oh_over4_div",
+   "H": 1,
+   "bump": false,
+   "bfs": true,
+   "mask": false,
+   "lu": 0.0
+  },
+  "val_obj": 0.6866666666666666
+ },
+ "base/H1/b1f0m0/lu0.0": {
+  "labels": [
+   "best purely learned (no rule filter, no known-map distance)"
+  ],
+  "cfg": {
+   "model": "base",
+   "H": 1,
+   "bump": true,
+   "bfs": false,
+   "mask": false,
+   "lu": 0.0
+  },
+  "val_obj": 0.25
+ }
+}

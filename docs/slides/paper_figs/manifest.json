@@ -1,0 +1,79 @@
+{
+ "dreamerv2_fig2_world_model": {
+  "paper": "dreamerv2",
+  "page": 3,
+  "caption": "Figure 2",
+  "w": 1419,
+  "h": 794
+ },
+ "dreamerv2_fig3_actor_critic": {
+  "paper": "dreamerv2",
+  "page": 5,
+  "caption": "Figure 3",
+  "w": 1284,
+  "h": 737
+ },
+ "harmony_fig1_multitask": {
+  "paper": "harmony",
+  "page": 2,
+  "caption": "Figure 1",
+  "w": 1566,
+  "h": 385
+ },
+ "harmony_fig2_analysis": {
+  "paper": "harmony",
+  "page": 3,
+  "caption": "Figure 2",
+  "w": 1698,
+  "h": 476
+ },
+ "harmony_fig3_reward_coef": {
+  "paper": "harmony",
+  "page": 4,
+  "caption": "Figure 3",
+  "w": 1635,
+  "h": 514
+ },
+ "harmony_fig4_overview": {
+  "paper": "harmony",
+  "page": 5,
+  "caption": "Figure 4",
+  "w": 1701,
+  "h": 427
+ },
+ "harmony_fig6_curves": {
+  "paper": "harmony",
+  "page": 7,
+  "caption": "Figure 6",
+  "w": 1712,
+  "h": 785
+ },
+ "harmony_fig8_dreamerv3": {
+  "paper": "harmony",
+  "page": 8,
+  "caption": "Figure 8",
+  "w": 1701,
+  "h": 392
+ },
+ "harmony_fig9_atari": {
+  "paper": "harmony",
+  "page": 8,
+  "caption": "Figure 9",
+  "w": 840,
+  "h": 322
+ },
+ "storm_fig2_structure": {
+  "paper": "storm",
+  "page": 4,
+  "caption": "Figure 2",
+  "w": 1142,
+  "h": 631
+ },
+ "dreamerv3_fig3_training": {
+  "paper": "dreamerv3",
+  "page": 3,
+  "caption": "Figure 3",
+  "w": 741,
+  "h": 719
+ }
+}

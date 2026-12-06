@@ -1,0 +1,13 @@
+mode,method,condition,seed,success_rate,avg_reward,rival_win_rate,avg_steps,avg_steps_success,ms_per_step,n_episodes
+fixed,WM-1step-goal,train_layouts,0,0.0,-12.74,1.0,31.4,,2.279493630574472,5
+fixed,WM-3step-goal,train_layouts,0,0.0,-11.68,0.8,30.8,,7.933432467531439,5
+fixed,WM-1step-goal,unseen_layouts,0,0.0,-12.5,1.0,25.0,,2.272731200004273,5
+fixed,WM-3step-goal,unseen_layouts,0,0.0,-12.5,1.0,25.0,,7.970317599995724,5
+fixed,WM-1step-goal,fast_rival,0,0.0,-11.42,1.0,18.2,,2.266393406598881,5
+fixed,WM-3step-goal,fast_rival,0,0.0,-11.399999999999997,0.8,38.0,,7.954986842109017,5
+multistep,WM-1step-goal,train_layouts,0,0.0,-12.58,1.0,25.8,,2.267580620161263,5
+multistep,WM-3step-goal,train_layouts,0,0.0,-11.16,0.8,25.6,,8.00958203125024,5
+multistep,WM-1step-goal,unseen_layouts,0,0.0,-12.5,1.0,25.0,,2.225847999998223,5
+multistep,WM-3step-goal,unseen_layouts,0,0.0,-12.5,1.0,25.0,,7.8931191999990915,5
+multistep,WM-1step-goal,fast_rival,0,0.0,-11.82,1.0,18.2,,2.2598571428608802,5
+multistep,WM-3step-goal,fast_rival,0,0.0,-10.38,0.8,17.8,,7.933383146066487,5

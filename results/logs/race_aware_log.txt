@@ -1,0 +1,11 @@
+﻿== Tuning mu on M1 (training layouts, episode seeds 777+) ==
+  H=1 mu=0.0: success 0.183 (n=120)
+  H=1 mu=0.1: success 0.292 (n=120)
+  H=1 mu=0.2: success 0.367 (n=120)
+  H=1 mu=0.4: success 0.342 (n=120)
+  H=3 mu=0.0: success 0.033 (n=120)
+  H=3 mu=0.1: success 0.067 (n=120)
+  H=3 mu=0.2: success 0.058 (n=120)
+  H=3 mu=0.4: success 0.100 (n=120)
+mu* = {1: 0.2, 3: 0.4} {1: 'tuning picked this mu', 3: 'tuning picked this mu'}
+== Test ==

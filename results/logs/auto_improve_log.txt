@@ -1,0 +1,91 @@
+﻿[   0.0 min] started; preset full
+[   0.0 min] waiting for Stage 1 (results/ablation_m4/summary.md) so the two jobs do not compete for the CPU ...
+[  22.0 min] Stage 1 finished
+[  22.0 min] equivalence check AutoPlanner vs WMPlanner: 25/25 identical actions
+[  22.0 min] == S1: planner options on the baseline model ==
+[  22.5 min] [S1] base/H1/b0f0m0/lu0.0                                 val 0.183 (train 0.17, unseen 0.19) wasted 36% [30s]
+[  22.9 min] [S1] base/H1/b1f0m0/lu0.0                                 val 0.250 (train 0.25, unseen 0.25) wasted 18% [23s]
+[  23.3 min] [S1] base/H1/b0f1m0/lu0.0                                 val 0.437 (train 0.37, unseen 0.50) wasted 15% [23s]
+[  23.6 min] [S1] base/H1/b0f0m1/lu0.0                                 val 0.370 (train 0.37, unseen 0.37) wasted 2% [19s]
+[  23.9 min] [S1] base/H1/b1f1m0/lu0.0                                 val 0.403 (train 0.35, unseen 0.46) wasted 11% [20s]
+[  24.3 min] [S1] base/H1/b1f0m1/lu0.0                                 val 0.337 (train 0.34, unseen 0.33) wasted 2% [19s]
+[  24.6 min] [S1] base/H1/b0f1m1/lu0.0                                 val 0.513 (train 0.45, unseen 0.57) wasted 2% [19s]
+[  24.9 min] [S1] base/H1/b1f1m1/lu0.0                                 val 0.473 (train 0.45, unseen 0.49) wasted 2% [19s]
+[  26.3 min] [S1] base/H3/b0f0m0/lu0.0                                 val 0.060 (train 0.03, unseen 0.09) wasted 32% [86s]
+[  27.6 min] [S1] base/H3/b1f0m0/lu0.0                                 val 0.110 (train 0.10, unseen 0.12) wasted 19% [79s]
+[  29.0 min] [S1] base/H3/b0f1m0/lu0.0                                 val 0.103 (train 0.10, unseen 0.11) wasted 32% [83s]
+[  30.2 min] [S1] base/H3/b0f0m1/lu0.0                                 val 0.170 (train 0.21, unseen 0.13) wasted 2% [69s]
+[  31.5 min] [S1] base/H3/b1f1m0/lu0.0                                 val 0.120 (train 0.12, unseen 0.12) wasted 19% [77s]
+[  32.6 min] [S1] base/H3/b1f0m1/lu0.0                                 val 0.143 (train 0.17, unseen 0.12) wasted 2% [71s]
+[  33.8 min] [S1] base/H3/b0f1m1/lu0.0                                 val 0.193 (train 0.24, unseen 0.15) wasted 2% [70s]
+[  35.0 min] [S1] base/H3/b1f1m1/lu0.0                                 val 0.190 (train 0.24, unseen 0.14) wasted 2% [70s]
+[  35.0 min] S1 best planner options: [('base/H1/b0f1m1/lu0.0', 0.513), ('base/H1/b1f1m1/lu0.0', 0.473), ('base/H1/b0f1m0/lu0.0', 0.437)]
+[  35.0 min] == S2: model candidates ==
+[  37.9 min] trained oh seed 0 in 175s
+[  40.8 min] trained oh seed 1 in 173s
+[  43.7 min] trained oh seed 2 in 173s
+[  43.7 min]    oh: collision stats (train layouts) {'wall_false_move_pct': 8.993157744407654, 'free_move_acc_pct': 98.09758067131042}
+[  46.5 min] trained oh_over4 seed 0 in 168s
+[  49.3 min] trained oh_over4 seed 1 in 169s
+[  52.1 min] trained oh_over4 seed 2 in 168s
+[  52.1 min]    oh_over4: collision stats (train layouts) {'wall_false_move_pct': 4.887585714459419, 'free_move_acc_pct': 95.63562870025635}
+[  57.7 min] trained div_over4 seed 0 in 335s
+[  63.3 min] trained div_over4 seed 1 in 335s
+[  69.0 min] trained div_over4 seed 2 in 340s
+[  69.0 min]    div_over4: collision stats (train layouts) {'wall_false_move_pct': 13.978494703769684, 'free_move_acc_pct': 91.18173718452454}
+[  74.6 min] trained oh_over4_div seed 0 in 337s
+[  80.3 min] trained oh_over4_div seed 1 in 339s
+[  85.8 min] trained oh_over4_div seed 2 in 334s
+[  85.8 min]    oh_over4_div: collision stats (train layouts) {'wall_false_move_pct': 0.9775171056389809, 'free_move_acc_pct': 97.6051926612854}
+[  86.1 min] [S2] over4/H1/b0f1m1/lu0.0                                val 0.417 (train 0.41, unseen 0.42) wasted 2% [18s]
+[  86.5 min] [S2] over4/H1/b1f1m1/lu0.0                                val 0.400 (train 0.42, unseen 0.38) wasted 2% [19s]
+[  86.8 min] [S2] over4/H1/b0f1m0/lu0.0                                val 0.383 (train 0.34, unseen 0.43) wasted 15% [20s]
+[  88.0 min] [S2] over4/H3/b0f1m1/lu0.0                                val 0.143 (train 0.15, unseen 0.13) wasted 2% [74s]
+[  89.3 min] [S2] over4/H3/b1f1m1/lu0.0                                val 0.137 (train 0.15, unseen 0.13) wasted 2% [74s]
+[  90.8 min] [S2] over4/H3/b0f1m0/lu0.0                                val 0.097 (train 0.06, unseen 0.13) wasted 26% [90s]
+[  91.1 min] [S2] oh/H1/b0f1m1/lu0.0                                   val 0.680 (train 0.58, unseen 0.78) wasted 2% [21s]
+[  91.5 min] [S2] oh/H1/b1f1m1/lu0.0                                   val 0.640 (train 0.55, unseen 0.73) wasted 2% [22s]
+[  91.8 min] [S2] oh/H1/b0f1m0/lu0.0                                   val 0.657 (train 0.59, unseen 0.73) wasted 14% [22s]
+[  93.4 min] [S2] oh/H3/b0f1m1/lu0.0                                   val 0.147 (train 0.18, unseen 0.11) wasted 2% [94s]
+[  94.8 min] [S2] oh/H3/b1f1m1/lu0.0                                   val 0.130 (train 0.17, unseen 0.09) wasted 2% [87s]
+[  96.5 min] [S2] oh/H3/b0f1m0/lu0.0                                   val 0.083 (train 0.09, unseen 0.07) wasted 25% [100s]
+[  96.8 min] [S2] oh_over4/H1/b0f1m1/lu0.0                             val 0.620 (train 0.57, unseen 0.67) wasted 2% [20s]
+[  97.2 min] [S2] oh_over4/H1/b1f1m1/lu0.0                             val 0.583 (train 0.53, unseen 0.64) wasted 2% [20s]
+[  97.6 min] [S2] oh_over4/H1/b0f1m0/lu0.0                             val 0.553 (train 0.50, unseen 0.61) wasted 19% [23s]
+[  99.1 min] [S2] oh_over4/H3/b0f1m1/lu0.0                             val 0.143 (train 0.13, unseen 0.15) wasted 2% [89s]
+[ 100.5 min] [S2] oh_over4/H3/b1f1m1/lu0.0                             val 0.147 (train 0.13, unseen 0.16) wasted 2% [88s]
+[ 102.3 min] [S2] oh_over4/H3/b0f1m0/lu0.0                             val 0.100 (train 0.10, unseen 0.10) wasted 28% [108s]
+[ 102.7 min] [S2] div_over4/H1/b0f1m1/lu0.0                            val 0.400 (train 0.29, unseen 0.51) wasted 2% [20s]
+[ 103.0 min] [S2] div_over4/H1/b1f1m1/lu0.0                            val 0.353 (train 0.27, unseen 0.44) wasted 2% [21s]
+[ 103.4 min] [S2] div_over4/H1/b0f1m0/lu0.0                            val 0.343 (train 0.25, unseen 0.43) wasted 15% [20s]
+[ 104.6 min] [S2] div_over4/H3/b0f1m1/lu0.0                            val 0.127 (train 0.15, unseen 0.11) wasted 2% [77s]
+[ 105.9 min] [S2] div_over4/H3/b1f1m1/lu0.0                            val 0.100 (train 0.11, unseen 0.09) wasted 2% [77s]
+[ 107.4 min] [S2] div_over4/H3/b0f1m0/lu0.0                            val 0.080 (train 0.07, unseen 0.09) wasted 28% [87s]
+[ 107.7 min] [S2] oh_over4_div/H1/b0f1m1/lu0.0                         val 0.717 (train 0.59, unseen 0.85) wasted 2% [19s]
+[ 108.0 min] [S2] oh_over4_div/H1/b1f1m1/lu0.0                         val 0.673 (train 0.56, unseen 0.79) wasted 2% [19s]
+[ 108.3 min] [S2] oh_over4_div/H1/b0f1m0/lu0.0                         val 0.687 (train 0.55, unseen 0.82) wasted 10% [19s]
+[ 109.7 min] [S2] oh_over4_div/H3/b0f1m1/lu0.0                         val 0.293 (train 0.22, unseen 0.37) wasted 2% [86s]
+[ 111.1 min] [S2] oh_over4_div/H3/b1f1m1/lu0.0                         val 0.227 (train 0.19, unseen 0.27) wasted 3% [85s]
+[ 113.0 min] [S2] oh_over4_div/H3/b0f1m0/lu0.0                         val 0.177 (train 0.15, unseen 0.21) wasted 28% [108s]
+[ 113.0 min] S2 best: oh_over4_div/H1/b0f1m1/lu0.0 0.717 -> ensemble base model: oh_over4_div
+[ 113.0 min] == S3: ensemble (K=3) with uncertainty penalty ==
+[ 118.7 min] trained oh_over4_div_m1 seed 0 in 342s
+[ 124.2 min] trained oh_over4_div_m1 seed 1 in 331s
+[ 129.8 min] trained oh_over4_div_m1 seed 2 in 338s
+[ 135.4 min] trained oh_over4_div_m2 seed 0 in 338s
+[ 141.6 min] trained oh_over4_div_m2 seed 1 in 371s
+[ 147.2 min] trained oh_over4_div_m2 seed 2 in 337s
+[ 148.0 min] [S3] ens:oh_over4_div/H1/b0f1m1/lu0.0                     val 0.707 (train 0.57, unseen 0.85) wasted 2% [43s]
+[ 148.7 min] [S3] ens:oh_over4_div/H1/b0f1m1/lu0.5                     val 0.707 (train 0.57, unseen 0.84) wasted 2% [44s]
+[ 149.4 min] [S3] ens:oh_over4_div/H1/b0f1m1/lu1.0                     val 0.710 (train 0.57, unseen 0.85) wasted 2% [44s]
+[ 150.1 min] [S3] ens:oh_over4_div/H1/b0f1m1/lu2.0                     val 0.677 (train 0.55, unseen 0.80) wasted 2% [43s]
+[ 153.9 min] [S3] ens:oh_over4_div/H3/b0f1m1/lu0.0                     val 0.383 (train 0.35, unseen 0.42) wasted 2% [225s]
+[ 157.6 min] [S3] ens:oh_over4_div/H3/b0f1m1/lu0.5                     val 0.397 (train 0.37, unseen 0.42) wasted 2% [225s]
+[ 161.4 min] [S3] ens:oh_over4_div/H3/b0f1m1/lu1.0                     val 0.383 (train 0.33, unseen 0.44) wasted 2% [224s]
+[ 165.1 min] [S3] ens:oh_over4_div/H3/b0f1m1/lu2.0                     val 0.347 (train 0.30, unseen 0.39) wasted 2% [226s]
+[ 165.1 min] == FINAL TEST (selected on validation only) ==
+[ 166.2 min] tested oh_over4_div/H1/b0f1m1/lu0.0 (66s)
+[ 167.4 min] tested oh_over4_div/H1/b0f1m0/lu0.0 (68s)
+[ 168.5 min] tested base/H1/b1f0m0/lu0.0 (68s)
+[ 168.5 min] summary written to results\auto_improve\summary.md
+[ 168.5 min] ALL DONE

@@ -1,0 +1,85 @@
+﻿seed 0: loaded baseline results\full\models\wm_fixed_seed0.pt
+seed 0: training multistep K=3
+  epoch   0  loss 4.4852  val_obs_mse 0.5780
+  epoch   5  loss 1.2877  val_obs_mse 0.4225
+  epoch  10  loss 1.1449  val_obs_mse 0.3864
+  epoch  15  loss 1.0331  val_obs_mse 0.3705
+  epoch  20  loss 0.9180  val_obs_mse 0.3618
+  epoch  25  loss 0.8189  val_obs_mse 0.3512
+  epoch  30  loss 0.7299  val_obs_mse 0.3511
+  epoch  35  loss 0.6490  val_obs_mse 0.3439
+  epoch  40  loss 0.5975  val_obs_mse 0.3437
+  epoch  45  loss 0.5771  val_obs_mse 0.3344
+  epoch  50  loss 0.5187  val_obs_mse 0.3232
+  epoch  55  loss 0.5007  val_obs_mse 0.3260
+  epoch  59  loss 0.4754  val_obs_mse 0.3210
+  trained in 313s
+  fixed     train_layouts   H=1 success 0.27 rival-wins 0.63
+  fixed     train_layouts   H=3 success 0.10 rival-wins 0.77
+  fixed     unseen_layouts  H=1 success 0.03 rival-wins 0.43
+  fixed     unseen_layouts  H=3 success 0.00 rival-wins 0.60
+  fixed     fast_rival      H=1 success 0.17 rival-wins 0.83
+  fixed     fast_rival      H=3 success 0.00 rival-wins 1.00
+  multistep train_layouts   H=1 success 0.07 rival-wins 0.77
+  multistep train_layouts   H=3 success 0.03 rival-wins 0.87
+  multistep unseen_layouts  H=1 success 0.03 rival-wins 0.60
+  multistep unseen_layouts  H=3 success 0.00 rival-wins 0.73
+  multistep fast_rival      H=1 success 0.07 rival-wins 0.83
+  multistep fast_rival      H=3 success 0.07 rival-wins 0.93
+seed 1: loaded baseline results\full\models\wm_fixed_seed1.pt
+seed 1: training multistep K=3
+  epoch   0  loss 4.0533  val_obs_mse 0.5543
+  epoch   5  loss 1.2931  val_obs_mse 0.4085
+  epoch  10  loss 1.1427  val_obs_mse 0.3858
+  epoch  15  loss 1.0473  val_obs_mse 0.3744
+  epoch  20  loss 0.8889  val_obs_mse 0.3690
+  epoch  25  loss 0.7837  val_obs_mse 0.3546
+  epoch  30  loss 0.6877  val_obs_mse 0.3471
+  epoch  35  loss 0.6079  val_obs_mse 0.3433
+  epoch  40  loss 0.5690  val_obs_mse 0.3331
+  epoch  45  loss 0.5353  val_obs_mse 0.3306
+  epoch  50  loss 0.4871  val_obs_mse 0.3209
+  epoch  55  loss 0.4846  val_obs_mse 0.3246
+  epoch  59  loss 0.4823  val_obs_mse 0.3205
+  trained in 345s
+  fixed     train_layouts   H=1 success 0.33 rival-wins 0.43
+  fixed     train_layouts   H=3 success 0.10 rival-wins 0.77
+  fixed     unseen_layouts  H=1 success 0.03 rival-wins 0.60
+  fixed     unseen_layouts  H=3 success 0.03 rival-wins 0.67
+  fixed     fast_rival      H=1 success 0.20 rival-wins 0.57
+  fixed     fast_rival      H=3 success 0.00 rival-wins 0.80
+  multistep train_layouts   H=1 success 0.03 rival-wins 0.93
+  multistep train_layouts   H=3 success 0.00 rival-wins 0.97
+  multistep unseen_layouts  H=1 success 0.03 rival-wins 0.57
+  multistep unseen_layouts  H=3 success 0.00 rival-wins 0.73
+  multistep fast_rival      H=1 success 0.07 rival-wins 0.77
+  multistep fast_rival      H=3 success 0.00 rival-wins 1.00
+seed 2: loaded baseline results\full\models\wm_fixed_seed2.pt
+seed 2: training multistep K=3
+  epoch   0  loss 4.2504  val_obs_mse 0.5994
+  epoch   5  loss 1.2366  val_obs_mse 0.4199
+  epoch  10  loss 1.1098  val_obs_mse 0.3887
+  epoch  15  loss 0.9986  val_obs_mse 0.3734
+  epoch  20  loss 0.9035  val_obs_mse 0.3615
+  epoch  25  loss 0.8132  val_obs_mse 0.3560
+  epoch  30  loss 0.7184  val_obs_mse 0.3475
+  epoch  35  loss 0.6533  val_obs_mse 0.3470
+  epoch  40  loss 0.6212  val_obs_mse 0.3414
+  epoch  45  loss 0.5858  val_obs_mse 0.3369
+  epoch  50  loss 0.5419  val_obs_mse 0.3297
+  epoch  55  loss 0.5617  val_obs_mse 0.3276
+  epoch  59  loss 0.4985  val_obs_mse 0.3227
+  trained in 337s
+  fixed     train_layouts   H=1 success 0.27 rival-wins 0.67
+  fixed     train_layouts   H=3 success 0.10 rival-wins 0.70
+  fixed     unseen_layouts  H=1 success 0.00 rival-wins 0.77
+  fixed     unseen_layouts  H=3 success 0.03 rival-wins 0.73
+  fixed     fast_rival      H=1 success 0.27 rival-wins 0.70
+  fixed     fast_rival      H=3 success 0.07 rival-wins 0.87
+  multistep train_layouts   H=1 success 0.17 rival-wins 0.80
+  multistep train_layouts   H=3 success 0.00 rival-wins 0.97
+  multistep unseen_layouts  H=1 success 0.00 rival-wins 0.50
+  multistep unseen_layouts  H=3 success 0.00 rival-wins 0.53
+  multistep fast_rival      H=1 success 0.00 rival-wins 1.00
+  multistep fast_rival      H=3 success 0.00 rival-wins 1.00
+Done in 21.7 min. Results in results\multistep/

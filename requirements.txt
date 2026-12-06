@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+gymnasium
+pygame
+tensorboard
+# CPU-only PyTorch (installed from the CPU wheel index, see README):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
