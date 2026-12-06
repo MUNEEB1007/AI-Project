@@ -1,4 +1,4 @@
-# STORM-Lite: planning with a transformer world model in a two-agent key-door game
+﻿# STORM-Lite: planning with a transformer world model in a two-agent key-door game
 
 A CPU-only research project for a university AI course. An AI agent races a scripted rival through a
 10x10 grid (key -> locked door -> goal) while gates open and close and moves sometimes slip. The agent
@@ -96,6 +96,7 @@ storm_lite/
 tests/                            sanity tests
 results/                          outputs of the runs above (see results/README.md)
 docs/                             design notes, progress log, AI disclosure, slide build pipeline
+  report/                         final research report (PDF), figures, build scripts
 Research Papers/                  the course papers (PDFs)
 Presentation/                     the presentation file
 ```
@@ -113,3 +114,4 @@ Presentation/                     the presentation file
 | Generalization / robustness | conditions: unseen layouts, high slip, fast gates, fast rival |
 | Multi-step prediction error | `pred_error.csv` in each results folder |
 | Generative-AI disclosure | `docs/AI_DISCLOSURE.md` |
+
